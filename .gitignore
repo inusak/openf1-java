@@ -1,0 +1,17 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Maven wrapper (keep mvnw scripts, ignore downloaded binary)
+.mvn/wrapper/maven-wrapper.jar
+
+# OS
+.DS_Store
