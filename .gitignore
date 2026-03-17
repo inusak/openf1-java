@@ -13,5 +13,8 @@ target/
 # Maven wrapper (keep mvnw scripts, ignore downloaded binary)
 .mvn/wrapper/maven-wrapper.jar
 
+# Claude Code
+CLAUDE.md
+
 # OS
 .DS_Store
